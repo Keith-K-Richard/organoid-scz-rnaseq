@@ -1,0 +1,17 @@
+# Settings for one run. Change these, not the code.
+
+counts: data/example/counts.csv        # genes x samples, raw integer counts
+samples: data/example/samples.csv      # optional; built from names if absent
+annotation: data/example/gene_annotation.csv   # optional Ensembl ID -> symbol
+gene_set: ""                           # optional one-column SCZ gene list
+
+region: autonomic                      # autonomic (A_) or cerebral (C_)
+reference: CONT_S                      # healthy line, saline
+drugs: [KT, HD, GD]
+
+alpha: 0.05                            # FDR threshold for padj
+lfc_report: 1                          # |log2FC| used only in the nominal count
+low_depth: 10000                       # libraries below this go in the sensitivity refit
+
+outdir: results
+seed: 20261210
