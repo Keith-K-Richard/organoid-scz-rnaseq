@@ -1,0 +1,12 @@
+# Real data never goes into the repo
+data/raw/
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+
+# Regenerate with: Rscript scripts/run_pipeline.R
+results/
+
+# Simulated example data; regenerate with: Rscript scripts/simulate_data.R
+data/example/*.csv
